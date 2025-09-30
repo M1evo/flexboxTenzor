@@ -4,3 +4,37 @@ body,
     height: 100%;
     margin: 0;
 }
+
+.flex-container {
+    width: 700px;
+    height: 300px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Общие стили для кружков */
+.flex-container > div {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%; /* круг */
+    background: #daa520; /* цвет */
+    box-sizing: border-box;
+}
+
+/* Вертикальные позиции */
+.flex-container > div:nth-child(1),
+.flex-container > div:nth-child(5) {
+    align-self: flex-start; /* верх */
+}
+
+.flex-container > div:nth-child(2),
+.flex-container > div:nth-child(4) {
+    align-self: center; /* центр по Y */
+}
+
+.flex-container > div:nth-child(3) {
+    align-self: flex-end; /* низ */
+}
